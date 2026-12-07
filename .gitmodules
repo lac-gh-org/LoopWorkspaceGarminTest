@@ -81,7 +81,7 @@
 	branch = smartwatch-manager-review
 [submodule "GarminSmartwatchKit"]
 	path = GarminSmartwatchKit
-	url = https://github.com/dabear/GarminSmartwatchKit.git
+	url = https://github.com/lac-gh-org/GarminSmartwatchKit.git
 [submodule "GlookoService"]
 	path = GlookoService
 	url = https://github.com/Nutcasey/GlookoService.git
