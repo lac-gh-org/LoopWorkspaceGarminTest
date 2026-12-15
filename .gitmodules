@@ -1,11 +1,11 @@
 [submodule "Loop"]
 	path = Loop
-	url = https://github.com/bjorninge-no-personal/LoopPebble.git
-	branch = smartwatch-manager-review
+	url = https://github.com/lac-gh-org/LoopPebble.git
+	branch = garmin-app-dev
 [submodule "LoopKit"]
 	path = LoopKit
-	url = https://github.com/dabear/LoopKit.git
-	branch = smartwatch-manager-review
+	url = https://github.com/lac-gh-org/LoopKit.git
+	branch = garmin-app-dev
 [submodule "CGMBLEKit"]
 	path = CGMBLEKit
 	url = https://github.com/LoopKit/CGMBLEKit.git
@@ -77,8 +77,8 @@
 	url = https://github.com/airedev326/RoundWhiteDiscKit.git
 [submodule "LupedSmartwatchKit"]
 	path = LupedSmartwatchKit
-	url = https://github.com/dabear/LupedSmartwatchKit.git
-	branch = smartwatch-manager-review
+	url = https://github.com/lac-gh-org/LupedSmartwatchKit.git
+	branch = garmin-app-dev
 [submodule "GarminSmartwatchKit"]
 	path = GarminSmartwatchKit
 	url = https://github.com/lac-gh-org/GarminSmartwatchKit.git
